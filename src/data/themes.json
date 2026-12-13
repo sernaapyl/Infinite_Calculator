@@ -1,0 +1,78 @@
+{
+  "themes": [
+    {
+      "id": "midnight",
+      "name": "Midnight",
+      "alt": "Месяц и звёзды на синем небе. На дисплее 2 + 3 и ответ 5.",
+      "reactionAlt": "По звёздному небу пролетает метеор. На дисплее 2 + 3 и ответ 5.",
+      "src": "assets/media/midnight.webp",
+      "thumb": "assets/media/midnight-thumb.webp",
+      "reaction": "assets/media/midnight-reaction.webp"
+    },
+    {
+      "id": "paris",
+      "name": "Paris",
+      "alt": "Эйфелева башня на фоне вечернего Парижа. На дисплее 2 + 3 и ответ 5.",
+      "reactionAlt": "На Эйфелевой башне зажигаются золотые огни. На дисплее 2 + 3 и ответ 5.",
+      "src": "assets/media/paris.webp",
+      "thumb": "assets/media/paris-thumb.webp",
+      "reaction": "assets/media/paris-reaction.webp"
+    },
+    {
+      "id": "sakura",
+      "name": "Сакура",
+      "alt": "Ветка цветущей сакуры на светлом фоне. На дисплее 2 + 3 и ответ 5.",
+      "reactionAlt": "Порыв ветра разносит розовые лепестки. На дисплее 2 + 3 и ответ 5.",
+      "src": "assets/media/sakura.webp",
+      "thumb": "assets/media/sakura-thumb.webp",
+      "reaction": "assets/media/sakura-reaction.webp"
+    },
+    {
+      "id": "hacker",
+      "name": "Hacker",
+      "alt": "Зелёный цифровой дождь на тёмном дисплее. Пример 2 + 3 и ответ 5.",
+      "reactionAlt": "Через цифровой дождь проходит линия сканирования. На дисплее 2 + 3 и ответ 5.",
+      "src": "assets/media/hacker.webp",
+      "thumb": "assets/media/hacker-thumb.webp",
+      "reaction": "assets/media/hacker-reaction.webp"
+    },
+    {
+      "id": "ocean",
+      "name": "Океан",
+      "alt": "Парусник на волнах и лунная дорожка. На дисплее 2 + 3 и ответ 5.",
+      "reactionAlt": "Волны под парусником становятся выше. На дисплее 2 + 3 и ответ 5.",
+      "src": "assets/media/ocean.webp",
+      "thumb": "assets/media/ocean-thumb.webp",
+      "reaction": "assets/media/ocean-reaction.webp"
+    }
+  ],
+  "studio": [
+    {
+      "id": "mountains",
+      "name": "ночь, луна, горы, дождь",
+      "alt": "Косой дождь над горными хребтами. Сквозь облака виден месяц.",
+      "src": "assets/media/mountains.webp",
+      "seed": 5,
+      "palette": "midnight",
+      "concepts": ["night", "moon", "mountains", "rain"]
+    },
+    {
+      "id": "sea",
+      "name": "закат, море, чайки",
+      "alt": "Чайки летят над морем в оранжевом свете заката.",
+      "src": "assets/media/sea.webp",
+      "seed": 6,
+      "palette": "sunset",
+      "concepts": ["sunset", "sea", "birds"]
+    },
+    {
+      "id": "city",
+      "name": "неоновый город",
+      "alt": "Неоновое небо, полумесяц и разноцветные окна высоток.",
+      "src": "assets/media/city.webp",
+      "seed": 7,
+      "palette": "neon",
+      "concepts": ["night", "city", "neon"]
+    }
+  ]
+}
